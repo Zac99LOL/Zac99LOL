@@ -16,6 +16,8 @@ I personally use AI for coding, but I don't ask it to make an entire project for
 
 ---
 
+[![Discord Presence](https://lanyard.cnrad.dev/api/736074366944673873?showDisplayName=true)](https://discord.com/users/736074366944673873)
+
 ![Zac's GitHub stats](./profile/stats.svg)
 
 ![Zac's top languages](./profile/top-langs.svg)
